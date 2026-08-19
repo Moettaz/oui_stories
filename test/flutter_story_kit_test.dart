@@ -1,5 +1,5 @@
+import 'package:flutter_story_kit/flutter_story_kit.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:oui_stories/oui_stories.dart';
 
 void main() {
   group('YoutubeLink', () {

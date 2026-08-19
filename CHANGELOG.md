@@ -2,6 +2,8 @@
 
 ## 0.1.0
 
+- Published as `flutter_story_kit` (`flutter_story` is already taken on pub.dev).
+
 - Initial release.
 - Story viewer for images, native videos, YouTube, and Facebook embeds.
 - `YoutubeLink` helpers (video id, embed URL, thumbnail, watch URL).

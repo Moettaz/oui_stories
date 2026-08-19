@@ -1,19 +1,19 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:oui_stories/oui_stories.dart';
+import 'package:flutter_story_kit/flutter_story_kit.dart';
 
-void main() => runApp(const OuiStoriesExampleApp());
+void main() => runApp(const FlutterStoryKitExampleApp());
 
-/// Demo application for the `oui_stories` package.
-class OuiStoriesExampleApp extends StatelessWidget {
+/// Demo application for the `flutter_story_kit` package.
+class FlutterStoryKitExampleApp extends StatelessWidget {
   /// Creates the example app.
-  const OuiStoriesExampleApp({super.key});
+  const FlutterStoryKitExampleApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'oui_stories example',
+      title: 'flutter_story_kit example',
       theme: ThemeData(colorSchemeSeed: Colors.deepPurple, useMaterial3: true),
       home: const _HomePage(),
     );
@@ -120,7 +120,7 @@ class _HomePageState extends State<_HomePage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('oui_stories')),
+      appBar: AppBar(title: const Text('flutter_story_kit')),
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [

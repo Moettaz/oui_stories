@@ -1,5 +1,5 @@
-name: oui_stories_example
-description: Example app for the oui_stories package.
+name: flutter_story_kit_example
+description: Example app for the flutter_story_kit package.
 publish_to: none
 version: 1.0.0+1
 
@@ -10,7 +10,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  oui_stories:
+  flutter_story_kit:
     path: ../
 
 dev_dependencies:

@@ -1,4 +1,4 @@
-# oui_stories
+# flutter_story_kit
 
 Lightweight Instagram-style **stories** for Flutter: images, native videos, **YouTube links**, Facebook embeds, a horizontal tray, media preload, and callback-based call-to-action buttons.
 
@@ -19,7 +19,7 @@ The package stays small on purpose. It does **not** fetch your API, does **not**
 
 ```yaml
 dependencies:
-  oui_stories: ^0.1.0
+  flutter_story_kit: ^0.1.0
 ```
 
 Then:
@@ -54,7 +54,7 @@ YouTube and Facebook slides run inside a WebView. Test them on a **real device**
 
 ```dart
 import 'package:flutter/material.dart';
-import 'package:oui_stories/oui_stories.dart';
+import 'package:flutter_story_kit/flutter_story_kit.dart';
 
 final stories = [
   Story(
@@ -193,12 +193,9 @@ That split is what keeps the package publishable and reusable. Heavy app service
 
 ## Publish to pub.dev
 
-1. Create a [pub.dev](https://pub.dev) account and, if you want a verified publisher, add a domain at [pub.dev/publishers](https://pub.dev/publishers).
-2. Put the package in its **own GitHub repo** (recommended) and set `repository:` / `homepage:` in `pubspec.yaml`.
-3. From this folder:
+Source lives at [github.com/Moettaz/oui_stories](https://github.com/Moettaz/oui_stories). From this folder:
 
 ```sh
-cd packages/oui_stories
 dart pub publish --dry-run
 dart pub publish
 ```

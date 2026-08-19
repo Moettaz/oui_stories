@@ -1,12 +1,11 @@
-name: oui_stories
+name: flutter_story_kit
 description: >-
   Lightweight Instagram-style Flutter stories: images, videos, YouTube and
   Facebook embeds, media preload, and tap-to-action callbacks.
 version: 0.1.0
-homepage: https://pub.dev/packages/oui_stories
-# Replace with your GitHub repo before publishing:
-# repository: https://github.com/YOUR_USERNAME/oui_stories
-# issue_tracker: https://github.com/YOUR_USERNAME/oui_stories/issues
+homepage: https://github.com/Moettaz/oui_stories
+repository: https://github.com/Moettaz/oui_stories
+issue_tracker: https://github.com/Moettaz/oui_stories/issues
 
 topics:
   - stories

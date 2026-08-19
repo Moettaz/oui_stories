@@ -1,10 +1,10 @@
-# oui_stories example
+# flutter_story_kit example
 
 Minimal Flutter app that shows a story tray with an image, a video, and a YouTube slide.
 
 ```sh
 cd example
-flutter create . --project-name oui_stories_example
+flutter create . --project-name flutter_story_kit_example
 flutter run
 ```
 
