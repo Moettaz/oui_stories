@@ -214,6 +214,13 @@ flutter test
 
 See [`example/`](example/) for a runnable demo with an image, a video, and a YouTube slide.
 
+## Author
+
+Created by **Moatez Zaghdoudi**.
+
+- GitHub: [Moettaz](https://github.com/Moettaz)
+- Repository: [github.com/Moettaz/oui_stories](https://github.com/Moettaz/oui_stories)
+
 ## License
 
-MIT
+MIT © Moatez Zaghdoudi

@@ -5,7 +5,7 @@ import 'package:flutter_story_kit/flutter_story_kit.dart';
 
 void main() => runApp(const FlutterStoryKitExampleApp());
 
-/// Demo application for the `flutter_story_kit` package.
+/// Demo application for the `flutter_story_kit` package by Moatez Zaghdoudi.
 class FlutterStoryKitExampleApp extends StatelessWidget {
   /// Creates the example app.
   const FlutterStoryKitExampleApp({super.key});
@@ -132,6 +132,11 @@ class _HomePageState extends State<_HomePage> {
             stories: _stories,
             openViewer: false,
             onStoryTap: _open,
+          ),
+          const Spacer(),
+          const Padding(
+            padding: EdgeInsets.all(16),
+            child: Text('Created by Moatez Zaghdoudi'),
           ),
         ],
       ),

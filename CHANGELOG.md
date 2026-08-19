@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- Credit Moatez Zaghdoudi as the package author in the license, README, and example.
+
 ## 0.1.0
 
 - Published as `flutter_story_kit` (`flutter_story` is already taken on pub.dev).
