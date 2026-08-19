@@ -2,7 +2,7 @@ name: flutter_story_kit
 description: >-
   Lightweight Instagram-style Flutter stories: images, videos, YouTube and
   Facebook embeds, media preload, and tap-to-action callbacks.
-version: 0.1.1
+version: 0.1.2
 homepage: https://github.com/Moettaz/oui_stories
 repository: https://github.com/Moettaz/oui_stories
 issue_tracker: https://github.com/Moettaz/oui_stories/issues
@@ -13,6 +13,13 @@ topics:
   - youtube
   - video
   - flutter
+
+# Shown on pub.dev. Auto-detection failed because this package depends
+# on video_player + webview_flutter (YouTube / Facebook embeds).
+platforms:
+  android:
+  ios:
+  macos:
 
 environment:
   sdk: ">=3.0.0 <4.0.0"

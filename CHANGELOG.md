@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Declare Android, iOS, and macOS in `pubspec.yaml` so pub.dev no longer shows unknown platforms.
+
 ## 0.1.1
 
 - Credit Moatez Zaghdoudi as the package author in the license, README, and example.

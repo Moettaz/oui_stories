@@ -19,7 +19,7 @@ The package stays small on purpose. It does **not** fetch your API, does **not**
 
 ```yaml
 dependencies:
-  flutter_story_kit: ^0.1.0
+  flutter_story_kit: ^0.1.2
 ```
 
 Then:
