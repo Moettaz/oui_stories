@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+- Add pub.dev screenshots for the story tray, viewer, and action button.
+
 ## 0.1.2
 
 - Declare Android, iOS, and macOS in `pubspec.yaml` so pub.dev no longer shows unknown platforms.

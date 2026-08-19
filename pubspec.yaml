@@ -2,7 +2,7 @@ name: flutter_story_kit
 description: >-
   Lightweight Instagram-style Flutter stories: images, videos, YouTube and
   Facebook embeds, media preload, and tap-to-action callbacks.
-version: 0.1.2
+version: 0.1.3
 homepage: https://github.com/Moettaz/oui_stories
 repository: https://github.com/Moettaz/oui_stories
 issue_tracker: https://github.com/Moettaz/oui_stories/issues
@@ -39,3 +39,11 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+
+screenshots:
+  - description: Full-screen story viewer with progress, header, and close button.
+    path: screenshots/story_viewer.png
+  - description: Horizontal story tray with seen and unseen gradient rings.
+    path: screenshots/story_tray.png
+  - description: Story viewer with a call-to-action button (Voir l'offre).
+    path: screenshots/story_action.png

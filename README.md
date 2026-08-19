@@ -4,6 +4,10 @@ Lightweight Instagram-style **stories** for Flutter: images, native videos, **Yo
 
 The package stays small on purpose. It does **not** fetch your API, does **not** navigate to offers, and does **not** depend on GetX, Sizer, or Sentry. You own networking and navigation; the widget owns playback, gestures, and progress.
 
+![Story viewer](screenshots/story_viewer.png)
+![Story tray](screenshots/story_tray.png)
+![Story action](screenshots/story_action.png)
+
 ## Features
 
 - Image, video, YouTube, and Facebook slides
@@ -19,7 +23,7 @@ The package stays small on purpose. It does **not** fetch your API, does **not**
 
 ```yaml
 dependencies:
-  flutter_story_kit: ^0.1.2
+  flutter_story_kit: ^0.1.3
 ```
 
 Then:
