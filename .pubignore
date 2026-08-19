@@ -1,0 +1,9 @@
+# Extra files to keep the published archive small.
+.dart_tool/
+build/
+coverage/
+**/doc/api/
+example/.dart_tool/
+example/build/
+example/.flutter-plugins
+example/.flutter-plugins-dependencies

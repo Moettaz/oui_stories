@@ -1,0 +1,35 @@
+name: oui_stories
+description: >-
+  Lightweight Instagram-style Flutter stories: images, videos, YouTube and
+  Facebook embeds, media preload, and tap-to-action callbacks.
+version: 0.1.0
+homepage: https://pub.dev/packages/oui_stories
+# Replace with your GitHub repo before publishing:
+# repository: https://github.com/YOUR_USERNAME/oui_stories
+# issue_tracker: https://github.com/YOUR_USERNAME/oui_stories/issues
+
+topics:
+  - stories
+  - instagram
+  - youtube
+  - video
+  - flutter
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cached_network_image: ^3.3.1
+  video_player: ^2.9.0
+  webview_flutter: ^4.8.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
